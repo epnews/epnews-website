@@ -1,0 +1,79 @@
+{
+  "sources": [
+    {
+      "label": "CPTPP joint ministerial statement, Nov. 27",
+      "url": "https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026/joint-ministerial-statement-for-the-11th-commission-meeting-of-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-cptpp-27-no",
+      "verified": true,
+      "checked_at": "2026-11-28T14:02:00Z",
+      "claims": [
+        "Three working groups, June timeline, Costa Rica status"
+      ],
+      "evidence_excerpt": "Paragraphs 96–102 confirm the June 26 decision to enter preparatory discussions, the Nov. 27 decision to establish separate working groups, and that Costa Rica deferred signing."
+    },
+    {
+      "label": "Government of Canada, CPTPP Commission meetings",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/backgrounder_commission-document_information_commission.aspx?lang=eng",
+      "verified": true,
+      "checked_at": "2026-11-28T14:02:00Z",
+      "claims": [
+        "Commission dates and formal decision"
+      ],
+      "evidence_excerpt": "Canada records the June preparatory discussions and the three accession working groups approved in Hanoi on Nov. 27."
+    },
+    {
+      "label": "U.S. Trade Representative, Section 301 proposals, Nov. 25",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+      "verified": true,
+      "checked_at": "2026-11-28T14:02:00Z",
+      "claims": [
+        "Indonesia tariff proposal and scope, additional CPTPP members affected, public comment and hearing dates"
+      ],
+      "evidence_excerpt": "USTR proposes tariffs up to 18% on Indonesian goods, net of existing Section 301 duties with exemptions, and sets January 5, 2027 for comments and January 25 for hearings."
+    },
+    {
+      "label": "Government of Canada, CPTPP accession process",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/accession_process-processus_adhesion.aspx?lang=eng",
+      "verified": true,
+      "checked_at": "2026-11-28T14:02:00Z",
+      "claims": [
+        "Working-group offers and Commission consensus"
+      ],
+      "evidence_excerpt": "Sections 3.3–3.6 describe compliance and market-access offers due within 30 days of the first meeting. Section 4.1 sets consensus approval."
+    },
+    {
+      "label": "U.S. Trade Representative, U.S. withdrawal from the TPP",
+      "url": "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases/2017/january/US-Withdraws-From-TPP",
+      "verified": true,
+      "checked_at": "2026-11-28T14:02:00Z",
+      "claims": [
+        "U.S. withdrawal from the TPP in 2017"
+      ],
+      "evidence_excerpt": "USTR issued formal withdrawal letters to the agreement’s signatories and depositary."
+    },
+    {
+      "label": "Reuters via Euronext, Nov. 27",
+      "url": "https://live.euronext.com/en/financial-news/cptpp-start-talks-accession-uae-indonesia-philippines",
+      "verified": true,
+      "checked_at": "2026-11-28T14:02:00Z",
+      "claims": [
+        "Independent corroboration, member roster, TPP context"
+      ],
+      "evidence_excerpt": "Reuters reports the Hanoi decision, identifies the 12 member economies and describes the CPTPP as the successor to the TPP."
+    }
+  ],
+  "image": {
+    "authentic": true,
+    "kind": "archival-photograph",
+    "original_source": "https://commons.wikimedia.org/wiki/File:Tanjung_Priok_container_terminal_2006.jpg",
+    "attribution": "Niels Johannes / Wikimedia Commons, CC BY-SA 4.0. File photo, 2006. Cropped and overlaid by EP News. License https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights": "Photo and photo adaptation CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); separate EP News masthead",
+    "width": 1600,
+    "height": 900,
+    "sha256": "c6776e1ca005b0249f17d1df390a4c1d9aa15e1736e9c90b6611d19b76f0b613",
+    "path": "assets/images/epnews-cptpp-indonesia-tariffs-20261128-1600x900.jpg",
+    "publisher_approved": true
+  },
+  "slug": "cptpp-indonesia-tariffs-20261128",
+  "publisher_approved": true,
+  "article_sha256": "aa5dea0447c13cf01a9616c6964a82f9589dfdbdb697ceb001218e9f7111c46f"
+}
