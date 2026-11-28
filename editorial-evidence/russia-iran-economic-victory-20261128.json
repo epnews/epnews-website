@@ -1,0 +1,89 @@
+{
+  "sources": [
+    {
+      "url": "https://fid.gov.lv/uploads/files/2026/9_Y.Pavytska_Stepping%20Up%20Sanctions%20Pressure%20on%20Russia%20in%20a%20Challenging%20Geopolitical%20Environment.pdf",
+      "verified": true,
+      "checked_at": "2026-11-28",
+      "evidence_excerpt": "KSE compared actual outcomes with a hypothetical no-war scenario and estimated roughly $62 billion extra oil export revenue and $21 billion extra oil and gas budget revenue.",
+      "claims": [
+        "KSE compared actual outcomes with a hypothetical no-war scenario and estimated roughly $62 billion extra oil export revenue and $21 billion extra oil and gas budget revenue."
+      ]
+    },
+    {
+      "url": "https://institute.kse.ua/news/russian-oil-tracker-october-2026-despite-multi-year-low-export-volumes-higher-global-prices-lifted-russias-oil-export-revenues-by-25/",
+      "verified": true,
+      "checked_at": "2026-11-28",
+      "evidence_excerpt": "September oil-export revenue was estimated at $17.7 billion, up 25% month over month despite low volumes. Conditional projections were $200 billion in 2026 and $159 billion in 2027.",
+      "claims": [
+        "September oil-export revenue was estimated at $17.7 billion, up 25% month over month despite low volumes. Conditional projections were $200 billion in 2026 and $159 billion in 2027."
+      ]
+    },
+    {
+      "url": "https://www.iea.org/reports/oil-market-report-november-2026",
+      "verified": true,
+      "checked_at": "2026-11-28",
+      "evidence_excerpt": "October Gulf exports excluding Oman reached 18.4 million barrels per day, 26% below prewar levels. North Sea Dated crude moved from $136 on October 8 to about $93 at report time. Attacks restricted Russian diesel supplies.",
+      "claims": [
+        "October Gulf exports excluding Oman reached 18.4 million barrels per day, 26% below prewar levels. North Sea Dated crude moved from $136 on October 8 to about $93 at report time. Attacks restricted Russian diesel supplies."
+      ]
+    },
+    {
+      "url": "https://interfax.com/newsroom/top-stories/120061/",
+      "verified": true,
+      "checked_at": "2026-11-28",
+      "evidence_excerpt": "On November 27 Alexander Novak said the pipeline gas contract was extended by three years on unchanged terms.",
+      "claims": [
+        "On November 27 Alexander Novak said the pipeline gas contract was extended by three years on unchanged terms."
+      ]
+    },
+    {
+      "url": "https://www.turkiyetoday.com/business/gazprom-botas-extend-russian-gas-supply-deal-by-3-years-3233338",
+      "verified": true,
+      "checked_at": "2026-11-28",
+      "evidence_excerpt": "Independent Turkish outlet reported Novak’s announcement of the three-year renewal with existing volumes and terms.",
+      "claims": [
+        "Independent Turkish outlet reported Novak’s announcement of the three-year renewal with existing volumes and terms."
+      ]
+    },
+    {
+      "url": "https://www.rigzone.com/news/wire/iran_turkey_extend_natural_gas_deal-27-nov-2026-185188-article/",
+      "verified": true,
+      "checked_at": "2026-11-28",
+      "evidence_excerpt": "Bloomberg reported that Türkiye and Iran also extended their gas arrangement.",
+      "claims": [
+        "Bloomberg reported that Türkiye and Iran also extended their gas arrangement."
+      ]
+    },
+    {
+      "url": "https://stg2.ofac.treasury.gov/system/files/2026-10/russia_gl135.pdf",
+      "verified": true,
+      "checked_at": "2026-11-28",
+      "evidence_excerpt": "October 9 license authorizes specified Russian-origin diesel transactions subject to stated exceptions through April 7, 2027.",
+      "claims": [
+        "October 9 license authorizes specified Russian-origin diesel transactions subject to stated exceptions through April 7, 2027."
+      ]
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/russia-is-contact-with-us-diesel-supply-novak-says-2026-11-27/",
+      "verified": true,
+      "checked_at": "2026-11-28",
+      "evidence_excerpt": "Russia partially lifted its own export ban after the October deal. Reuters reported that no Russian diesel cargoes had discharged in the United States under the arrangement as of November 27.",
+      "claims": [
+        "Russia partially lifted its own export ban after the October deal. Reuters reported that no Russian diesel cargoes had discharged in the United States under the arrangement as of November 27."
+      ]
+    }
+  ],
+  "image": {
+    "original_source": "Original AI-generated illustrative scene with the publisher’s approved EP News transparent masthead",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original generated illustration and publisher-provided masthead. No third-party photographs used.",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "path": "assets/images/russia-iran-economic-victory-20261128.png",
+    "sha256": "67e1f11b86924fcced52b178096daa9b2d08ce3b6e48a5609e56d311bde28506",
+    "publisher_approved": true
+  },
+  "slug": "russia-iran-economic-victory-20261128",
+  "publisher_approved": true,
+  "article_sha256": "81fb016035cbb94792c55e8c1d12723c41fc61f923bb587801b01e3f1208a993"
+}
