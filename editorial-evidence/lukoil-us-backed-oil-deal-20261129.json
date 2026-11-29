@@ -1,0 +1,79 @@
+{
+  "slug": "lukoil-us-backed-oil-deal-20261129",
+  "sources": [
+    {
+      "url": "https://home.treasury.gov/news/press-releases/sb0290",
+      "verified": true,
+      "claims": [
+        "Treasury designated Lukoil in October 2025 to increase pressure on Russian oil revenue."
+      ],
+      "checked_at": "2026-11-29",
+      "evidence_excerpt": "Treasury designated Lukoil in October 2025 to increase pressure on Russian oil revenue."
+    },
+    {
+      "url": "https://ofac.treasury.gov/faqs/1224",
+      "verified": true,
+      "claims": [
+        "OFAC permits negotiations and contingent contracts and requires separate closing authorization. Its review considers blocked funds, severance and avoidance of upfront value."
+      ],
+      "checked_at": "2026-11-29",
+      "evidence_excerpt": "OFAC permits negotiations and contingent contracts and requires separate closing authorization. Its review considers blocked funds, severance and avoidance of upfront value."
+    },
+    {
+      "url": "https://www.sttinfo.fi/tiedote/72538179/american-led-consortium-announces-agreement-to-acquire-lukoil-internationals-global-energy-portfolio?lang=en&publisherId=58763726",
+      "verified": true,
+      "claims": [
+        "The consortium announced a definitive agreement, identifies partners and operating assets, and describes proposed share consideration, custody and the DFC interest."
+      ],
+      "checked_at": "2026-11-29",
+      "evidence_excerpt": "The consortium announced a definitive agreement, identifies partners and operating assets, and describes proposed share consideration, custody and the DFC interest."
+    },
+    {
+      "url": "https://democrats-foreignaffairs.house.gov/2026/11/meeks-calls-on-admin-to-immediately-halt-dfc-role-in-lukoil-deal/",
+      "verified": true,
+      "claims": [
+        "Rep. Meeks called for the administration to stop DFC participation and alleged circumvention of a congressional restriction."
+      ],
+      "checked_at": "2026-11-29",
+      "evidence_excerpt": "Rep. Meeks called for the administration to stop DFC participation and alleged circumvention of a congressional restriction."
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/boehly-signs-us-backed-share-swap-deal-buy-lukoil-global-assets-2026-11-25/",
+      "verified": true,
+      "claims": [
+        "Reuters attributes the approximate securities figure to Boehly and a DFC official and reports the proposed board and profit-sharing terms."
+      ],
+      "checked_at": "2026-11-29",
+      "evidence_excerpt": "Reuters attributes the approximate securities figure to Boehly and a DFC official and reports the proposed board and profit-sharing terms."
+    },
+    {
+      "url": "https://apnews.com/article/8d5df1befb2ebb2a0ce4f6b259fcdf14",
+      "verified": true,
+      "claims": [
+        "AP reported the consortium agreement, proposed transaction, participants and scope."
+      ],
+      "checked_at": "2026-11-29",
+      "evidence_excerpt": "AP reported the consortium agreement, proposed transaction, participants and scope."
+    },
+    {
+      "url": "https://www.ft.com/content/643dc287-d112-4715-bdf1-aa49b98a4af7",
+      "verified": true,
+      "claims": [
+        "The FT reported a $22 billion pre-sanctions accounting valuation."
+      ],
+      "checked_at": "2026-11-29",
+      "evidence_excerpt": "The FT reported a $22 billion pre-sanctions accounting valuation."
+    }
+  ],
+  "image": {
+    "original_source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Petrotel_refinery,_Ploie%C8%99ti.jpg",
+    "attribution": "J Brew / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). File photo, 2009. Cropped and adapted.",
+    "rights": "CC BY-SA 2.0 for the adapted photograph. EP News masthead is a separate publisher mark.",
+    "authentic": true,
+    "path": "assets/images/lukoil-us-backed-oil-deal-20261129.jpg",
+    "sha256": "74fc0633456dbaa37c542109daa78fe042796fba7855773804f876186ff64794",
+    "publisher_approved": true
+  },
+  "publisher_approved": true,
+  "article_sha256": "45c2f04870e005a34fca72b76c7288792de9928451bebdbf84f3dd9b757c49e5"
+}
