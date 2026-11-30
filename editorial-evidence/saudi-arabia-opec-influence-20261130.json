@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "label": "Reuters, November 30 — Iraq denies plans to suspend OPEC membership after Reuters reports internal discussions",
+      "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/",
+      "claims": [
+        "Iraq membership denial, quota request and disputed capacity review"
+      ],
+      "evidence_excerpt": "Iraq denied plans to leave. Reuters reported internal discussions and a requested 5.9 million bpd quota against a preliminary 4.9 million bpd capacity estimate.",
+      "verified": true,
+      "checked_at": "2026-11-30T23:13:46.670827+00:00"
+    },
+    {
+      "label": "Reuters, November 30 — Iraq’s state oil marketer delays Basra crude loadings",
+      "url": "https://www.reuters.com/business/energy/iraqs-somo-delays-some-basra-crude-loading-december-november-due-over-allocation-2026-11-30/",
+      "claims": [
+        "Basra crude loads moved into December"
+      ],
+      "evidence_excerpt": "SOMO moved scheduled loadings into December due to over-allocation.",
+      "verified": true,
+      "checked_at": "2026-11-30T23:13:46.670827+00:00"
+    },
+    {
+      "label": "Reuters, November 27 — U.S. reportedly encouraged Iraq and Venezuela to consider leaving OPEC",
+      "url": "https://www.reuters.com/business/energy/us-pushed-venezuela-iraq-consider-leaving-opec-sources-say-2026-11-27/",
+      "claims": [
+        "Reported U.S. outreach and State Department response"
+      ],
+      "evidence_excerpt": "Reuters reported outreach to founding members Iraq and Venezuela. The State Department described its discussions with Baghdad as focused on infrastructure and development.",
+      "verified": true,
+      "checked_at": "2026-11-30T23:13:46.670827+00:00"
+    },
+    {
+      "label": "Reuters, April 28 — UAE announces departure from OPEC and OPEC+",
+      "url": "https://www.reuters.com/markets/commodities/uae-says-it-quits-opec-opec-statement-2026-04-28/",
+      "claims": [
+        "UAE departure effective May 1"
+      ],
+      "evidence_excerpt": "The UAE announced it was leaving both OPEC and OPEC+ effective May 1, 2026.",
+      "verified": true,
+      "checked_at": "2026-11-30T23:13:46.670827+00:00"
+    },
+    {
+      "label": "Associated Press, November 29 — Major OPEC+ members end meeting without disclosing 2027 production targets",
+      "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa",
+      "claims": [
+        "November 29 meeting and 2027 targets"
+      ],
+      "evidence_excerpt": "The meeting ended without disclosing 2027 production targets.",
+      "verified": true,
+      "checked_at": "2026-11-30T23:13:46.670827+00:00"
+    }
+  ],
+  "image": {
+    "original_source": "EP News commissioned AI illustration, composited with approved EP News masthead",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original editorial illustration created for EP News use",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "path": "assets/images/EP_News_OPEC_Hero_1600x900.jpg",
+    "sha256": "d8aaacf84af0a1b29842c1d2ba68fcfcdf4f2a6dad52fc5b5532418637ddd914",
+    "publisher_approved": true
+  },
+  "slug": "saudi-arabia-opec-influence-20261130",
+  "publisher_approved": true,
+  "article_sha256": "9e00dbcce6e0455c6532bfb750043d86bb6e1acc3cdfddba11fc8caa93fca922"
+}
