@@ -1,0 +1,80 @@
+{
+  "sources": [
+    {
+      "url": "https://quepasatoday.com/en/official/2026-11-29/nayibbukele-2127053446708691197/",
+      "verified": true,
+      "claims": [
+        "Bukele calls for disarmament and safe return, and offers withdrawal."
+      ],
+      "checked_at": "2026-11-30",
+      "evidence_excerpt": "Bukele calls for disarmament and safe return, and offers withdrawal."
+    },
+    {
+      "url": "https://www.aljazeera.com/amp/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
+      "verified": true,
+      "claims": [
+        "Independent reporting and English translation of the warning."
+      ],
+      "checked_at": "2026-11-30",
+      "evidence_excerpt": "Independent reporting and English translation of the warning."
+    },
+    {
+      "url": "https://apnews.com/article/822efd292abcd7caa13cf085956f93cc",
+      "verified": true,
+      "claims": [
+        "Four aviation technicians disappeared after the Oct. 18 attack. Bukele announced a rescue mission Oct. 21."
+      ],
+      "checked_at": "2026-11-30",
+      "evidence_excerpt": "Four aviation technicians disappeared after the Oct. 18 attack. Bukele announced a rescue mission Oct. 21."
+    },
+    {
+      "url": "https://www.reuters.com/world/americas/bukele-wins-fans-few-results-month-into-el-salvadors-deployment-haiti-2026-11-28/",
+      "verified": true,
+      "claims": [
+        "More than 2,000 troops deployed on a separate mission. Experts report limited territorial gains."
+      ],
+      "checked_at": "2026-11-30",
+      "evidence_excerpt": "More than 2,000 troops deployed on a separate mission. Experts report limited territorial gains."
+    },
+    {
+      "url": "https://www.washingtonpost.com/world/2026/11/29/el-salvadors-bukele-exports-gang-fight-haiti-popular-acclaim-concern/",
+      "verified": true,
+      "claims": [
+        "Older helicopter unit remains within the GSF. Haiti’s ministerial council authorized the separate mission."
+      ],
+      "checked_at": "2026-11-30",
+      "evidence_excerpt": "Older helicopter unit remains within the GSF. Haiti’s ministerial council authorized the separate mission."
+    },
+    {
+      "url": "https://www.unmissions.org/en/unsoh/news/security-council-extends-gang-suppression-force-and-unsoh-mandates",
+      "verified": true,
+      "claims": [
+        "Security Council extended multinational mission through March 31, 2027."
+      ],
+      "checked_at": "2026-11-30",
+      "evidence_excerpt": "Security Council extended multinational mission through March 31, 2027."
+    },
+    {
+      "url": "https://www.amnesty.org/en/latest/news/2026/11/haiti-los-gobiernos-de-haiti-y-el-salvador-deben-garantizar-que-el-despliegue-militar-salvadoreno-respete-los-derechos-humanos/",
+      "verified": true,
+      "claims": [
+        "Amnesty called for human rights safeguards and accountability."
+      ],
+      "checked_at": "2026-11-30",
+      "evidence_excerpt": "Amnesty called for human rights safeguards and accountability."
+    }
+  ],
+  "image": {
+    "authentic": true,
+    "kind": "archival-photograph",
+    "original_source": "https://commons.wikimedia.org/wiki/File:Bukele_en_Palacio_Nacional.jpg",
+    "attribution": "Casa Presidencial El Salvador / Wikimedia Commons (CC0 1.0). January 19, 2026 file photo. Cropped and composited by EP News.",
+    "rights": "CC0 1.0",
+    "path": "assets/images/epnews-bukele-haiti-warning-20261129-1600x900.jpg",
+    "sha256": "eaddc954edb23954ce988b456fd68ab27f5aad2d01519eb4a54a623faf5aee51",
+    "publisher_approved": true
+  },
+  "slug": "bukele-haiti-gang-warning-20261129",
+  "publisher_approved": true,
+  "article_sha256": "f901440a171d5011a3e7d080b746768e0fe344ff5bc49ce397950445eb5690f8"
+}
