@@ -515,5 +515,10 @@
     "path": "assets/images/epnews-bukele-haiti-warning-20261129-1600x900.jpg",
     "url": "https://drive.google.com/uc?export=download&id=10JF0W-nODRyorWAiOE4cjy_4C6XegkXr",
     "sha256": "eaddc954edb23954ce988b456fd68ab27f5aad2d01519eb4a54a623faf5aee51"
+  },
+  {
+    "path": "assets/images/EP_News_OPEC_Hero_1600x900.jpg",
+    "url": "https://drive.google.com/uc?export=download&id=1OS0DjctYNsMRVvnodCt_18P-UKVJAlb9",
+    "sha256": "d8aaacf84af0a1b29842c1d2ba68fcfcdf4f2a6dad52fc5b5532418637ddd914"
   }
 ]
