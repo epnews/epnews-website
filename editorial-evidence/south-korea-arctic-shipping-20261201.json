@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "label": "South Korean Ministry of Oceans and Fisheries",
+      "url": "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=90&docSeq=69057&menuSeq=485",
+      "claims": [
+        "Completed voyage",
+        "Felixstowe transit time and port calls"
+      ],
+      "evidence_excerpt": "The ministry confirmed the Aug. 22 departure, Oct. 11 return and 20-day, five-hour passage to Felixstowe.",
+      "checked_at": "2026-12-01T11:00:23.858Z",
+      "verified": true
+    },
+    {
+      "label": "Reuters interview with Vice Oceans Minister Nam Jae-heon",
+      "url": "https://www.reuters.com/sustainability/climate-energy/south-korea-pursues-new-arctic-shipping-route-hedge-against-suez-risks-2026-12-01/",
+      "claims": [
+        "2027 talks with shippers and cargo owners",
+        "Pilot comparison with Suez and observed ice",
+        "Canada talks"
+      ],
+      "evidence_excerpt": "On Dec. 1 Nam said the ministry was in talks about further trials using different ships and cargo.",
+      "checked_at": "2026-12-01T11:00:23.858Z",
+      "verified": true
+    },
+    {
+      "label": "ICIS coverage of the Arctic trial",
+      "url": "https://www.icis.com/explore/resources/news/2026/10/14/11237210/s-korea-completes-arctic-shipping-trial-short-term-commercial-viability-unclear/",
+      "claims": [
+        "Seasonal constraints and operating costs"
+      ],
+      "evidence_excerpt": "ICIS described a limited sailing season and commercial constraints including insurance, sanctions and icebreaking.",
+      "checked_at": "2026-12-01T11:00:23.858Z",
+      "verified": true
+    }
+  ],
+  "image": {
+    "original_source": "OpenAI-generated concept artwork composited with the approved EP News masthead",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original generated editorial artwork with EP News masthead for EP News publication",
+    "kind": "ai-generated-editorial-illustration",
+    "authentic": false,
+    "width": 1600,
+    "height": 900,
+    "path": "assets/images/south-korea-arctic-shipping-20261201.jpg",
+    "sha256": "4264daac937253e4b6de1399d04a3972d2bff15c2de309094950d1ba007073ec",
+    "publisher_approved": true
+  },
+  "slug": "south-korea-arctic-shipping-20261201",
+  "publisher_approved": true,
+  "article_sha256": "5fde9c7f2d016d81742bf498fc2f89294c55b9e10043e7fea6f0e7405641eb32"
+}
