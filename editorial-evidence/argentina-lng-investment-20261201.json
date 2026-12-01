@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "label": "YPF filing with the U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/Archives/edgar/data/904851/000155485526002449/MainDocument.htm",
+      "claims": [
+        "November 27 approval date",
+        "Estimated investment, ownership, capacity and financing status"
+      ],
+      "evidence_excerpt": "YPF describes the decision, two floating liquefaction units and the planned financing structure in its November 30 filing.",
+      "checked_at": "2026-12-01T10:54:13.744Z",
+      "verified": true
+    },
+    {
+      "label": "Eni project announcement",
+      "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
+      "claims": [
+        "November 30 public announcement",
+        "Lifetime cost basis and 2030 target"
+      ],
+      "evidence_excerpt": "The partners announced the decision in Buenos Aires and said the project targets first gas in 2030.",
+      "checked_at": "2026-12-01T10:54:13.744Z",
+      "verified": true
+    },
+    {
+      "label": "Reuters reporting",
+      "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/",
+      "claims": [
+        "520-kilometer pipeline",
+        "Projected spending through 2030 and 2050",
+        "Vessel startup schedule and incentive terms"
+      ],
+      "evidence_excerpt": "Reuters reported the planned pipeline length, government spending projections and the schedule outlined by YPF’s chief executive.",
+      "checked_at": "2026-12-01T10:54:13.744Z",
+      "verified": true
+    }
+  ],
+  "image": {
+    "original_source": "OpenAI-generated concept artwork composited with the approved EP News masthead",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original generated editorial artwork with EP News-owned masthead for EP News publication",
+    "kind": "ai-generated-editorial-illustration",
+    "authentic": false,
+    "width": 1600,
+    "height": 900,
+    "path": "assets/images/argentina-lng-investment-20261201.jpg",
+    "sha256": "b939f4f1d81eacbc036c5c33029592bff0e31e925178ded59462f53b4ebfb254",
+    "publisher_approved": true
+  },
+  "slug": "argentina-lng-investment-20261201",
+  "publisher_approved": true,
+  "article_sha256": "1f28d2dac9c0093bf796fb45846ede333a0cc478d85c8322e70c842038aedec2"
+}
