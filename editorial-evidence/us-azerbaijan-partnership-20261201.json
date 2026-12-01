@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "label": "Reuters on the planned White House signing",
+      "url": "https://www.reuters.com/world/trump-end-restrictions-cooperation-with-azerbaijan-us-official-says-2026-11-30/",
+      "claims": [
+        "Expected Dec. 1 signing",
+        "Proposed determination on U.S. assistance"
+      ],
+      "evidence_excerpt": "Reuters reported the plans on Nov. 30, citing a White House official.",
+      "verified": true,
+      "checked_at": "2026-12-01T11:07:01.518Z"
+    },
+    {
+      "label": "Anadolu on the White House meeting",
+      "url": "https://www.aa.com.tr/en/americas/trump-azerbaijan-s-president-to-sign-strategic-partnership-charter-at-white-house/4143412",
+      "claims": [
+        "Technical documents",
+        "Armenian transit corridor"
+      ],
+      "evidence_excerpt": "Anadolu reported the planned technical documents and described the corridor through southern Armenia.",
+      "verified": true,
+      "checked_at": "2026-12-01T11:07:01.518Z"
+    },
+    {
+      "label": "Azerbaijani presidency, February charter text",
+      "url": "https://president.az/en/articles/view/71553/print",
+      "claims": [
+        "Existing partnership scope",
+        "Transit project in February charter"
+      ],
+      "evidence_excerpt": "The published February charter covers defense, trade, energy and regional connectivity.",
+      "verified": true,
+      "checked_at": "2026-12-01T11:07:01.518Z"
+    },
+    {
+      "label": "Azerbaijani presidency, August 2025 White House visit",
+      "url": "https://president.az/en/pages/view/azerbaijan/visittous",
+      "claims": [
+        "Earlier Section 907 waiver",
+        "2025 summit"
+      ],
+      "evidence_excerpt": "The presidency records the prior waiver extension and the 2025 summit.",
+      "verified": true,
+      "checked_at": "2026-12-01T11:07:01.518Z"
+    }
+  ],
+  "image": {
+    "original_source": "OpenAI-generated editorial illustration with the approved EP News masthead",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original generated artwork and EP News masthead for EP News publication",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "width": 1600,
+    "height": 900,
+    "path": "assets/images/us-azerbaijan-partnership-20261201.jpg",
+    "sha256": "8263172ccc26058e6c1b315c676f4b9b61aac1d6fdd08a8d847f3130a4e24de7",
+    "publisher_approved": true
+  },
+  "slug": "us-azerbaijan-partnership-20261201",
+  "publisher_approved": true,
+  "article_sha256": "b8d691f10a2c5bacd5f4915b9cf40d97612af0119ca473a317c4e4166d884c91"
+}
