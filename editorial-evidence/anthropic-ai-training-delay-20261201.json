@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "label": "Dario Amodei’s essay",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "claims": [
+        "Pretraining delay",
+        "14-day policy",
+        "Proposed 60–90-day waiting period"
+      ],
+      "verified": true,
+      "checked_at": "2026-12-01T11:12:09.931Z",
+      "evidence_excerpt": "Amodei describes the training delay and the separate two-week restriction on successor-model research."
+    },
+    {
+      "label": "METR independent assessment",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "claims": [
+        "Estimated acceleration and uncertainty"
+      ],
+      "verified": true,
+      "checked_at": "2026-12-01T11:12:09.931Z",
+      "evidence_excerpt": "METR estimates roughly twice the earlier pace for capabilities on well-specified tasks, with high uncertainty."
+    },
+    {
+      "label": "Associated Press reporting",
+      "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+      "claims": [
+        "November 30 announcement",
+        "January target is conditional"
+      ],
+      "verified": true,
+      "checked_at": "2026-12-01T11:12:09.931Z",
+      "evidence_excerpt": "AP independently reported the delay of at least six weeks and the conditional January target."
+    },
+    {
+      "label": "Reuters reporting",
+      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+      "claims": [
+        "Scope of internal waiting period",
+        "Separate deployment and release decisions"
+      ],
+      "verified": true,
+      "checked_at": "2026-12-01T11:12:09.931Z",
+      "evidence_excerpt": "Reuters independently reported the waiting period and the separate pause on general releases."
+    }
+  ],
+  "image": {
+    "original_source": "OpenAI-generated data center illustration with approved EP News masthead",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original generated artwork and EP News masthead for EP News publication",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "width": 1600,
+    "height": 900,
+    "path": "assets/images/anthropic-ai-training-delay-20261201.jpg",
+    "sha256": "ca46686db02a00f45515ec6c9908f0b7308fdfcbcb1c18c3d0109794e1e7e126",
+    "publisher_approved": true
+  },
+  "slug": "anthropic-ai-training-delay-20261201",
+  "publisher_approved": true,
+  "article_sha256": "ee010bb53179cb7f907ddcef585ac653af90cff3f8814f31deae93ece15ec933"
+}

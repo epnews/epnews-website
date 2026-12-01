@@ -535,5 +535,10 @@
     "path": "assets/images/us-azerbaijan-partnership-20261201.jpg",
     "url": "https://drive.google.com/uc?export=download&id=1r01Dd2RwZWFrFbgpBjpxQb9obHNCQ9_t",
     "sha256": "8263172ccc26058e6c1b315c676f4b9b61aac1d6fdd08a8d847f3130a4e24de7"
+  },
+  {
+    "path": "assets/images/anthropic-ai-training-delay-20261201.jpg",
+    "url": "https://drive.google.com/uc?export=download&id=1aLqE7w2CzGy3J76WruJfDUdrurclDucy",
+    "sha256": "ca46686db02a00f45515ec6c9908f0b7308fdfcbcb1c18c3d0109794e1e7e126"
   }
 ]
