@@ -1,0 +1,107 @@
+{
+  "sources": [
+    {
+      "url": "https://stream.ceip.org/posts/2026/06/political-violence-in-the-us",
+      "verified": true,
+      "claims": [
+        "Carnegie researchers distinguish political violence, threats and intimidation from ordinary political disagreement."
+      ],
+      "checked_at": "2026-12-02T18:37:53.611514+00:00",
+      "evidence_excerpt": "Carnegie researchers distinguish political violence, threats and intimidation from ordinary political disagreement."
+    },
+    {
+      "url": "https://www.csis.org/analysis/united-states-headed-toward-civil-war",
+      "verified": true,
+      "claims": [
+        "CSIS distinguishes sporadic political violence from sustained organized armed conflict."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "CSIS distinguishes sporadic political violence from sustained organized armed conflict."
+    },
+    {
+      "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm",
+      "verified": true,
+      "claims": [
+        "Cloture requires three-fifths of senators duly chosen and sworn on most legislative questions."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "Cloture requires three-fifths of senators duly chosen and sworn on most legislative questions."
+    },
+    {
+      "url": "https://time.com/article/2026/12/01/democrats-senate-filibuster-reform/",
+      "verified": true,
+      "claims": [
+        "Markey and Gallego favor ending the filibuster, while Fetterman opposes abolition."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "Markey and Gallego favor ending the filibuster, while Fetterman opposes abolition."
+    },
+    {
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-president-bidens-supreme-court-reforms-proposal",
+      "verified": true,
+      "claims": [
+        "Markey said additional seats would restore balance and reclaim seats he believed Democrats should have filled."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "Markey said additional seats would restore balance and reclaim seats he believed Democrats should have filled."
+    },
+    {
+      "url": "https://www.congress.gov/crs_external_products/R/PDF/R47382/R47382.3.pdf",
+      "verified": true,
+      "claims": [
+        "Congress determines the size of the Court by statute."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "Congress determines the size of the Court by statute."
+    },
+    {
+      "url": "https://www.judiciary.senate.gov/press/dem/releases/durbin-schatz-welch-introduce-constitutional-amendment-to-end-undemocratic-electoral-college",
+      "verified": true,
+      "claims": [
+        "Durbin, Schatz and Welch backed direct election by popular vote."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "Durbin, Schatz and Welch backed direct election by popular vote."
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-118sjres121is/pdf/BILLS-118sjres121is.pdf",
+      "verified": true,
+      "claims": [
+        "S.J.Res.121 proposes direct election and specifies ratification by three-fourths of states."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "S.J.Res.121 proposes direct election and specifies ratification by three-fourths of states."
+    },
+    {
+      "url": "https://www.everycrsreport.com/reports/R48936.html",
+      "verified": true,
+      "claims": [
+        "CRS says formal abolition requires a constitutional amendment."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "CRS says formal abolition requires a constitutional amendment."
+    },
+    {
+      "url": "https://www.cfr.org/reports/preventing-us-election-violence-2024",
+      "verified": true,
+      "claims": [
+        "CFR discusses warning indicators for U.S. election violence."
+      ],
+      "checked_at": "2026-12-02T18:22:53Z",
+      "evidence_excerpt": "CFR discusses warning indicators for U.S. election violence."
+    }
+  ],
+  "image": {
+    "original_source": "EP News commissioned editorial illustration",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Generated for EP News editorial use",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "sha256": "69e71134b3a4660c58dabe0447e9b336573278c296652a187bf71eec42f62942",
+    "path": "assets/images/three-rules-civil-war-risk-20261202.jpg",
+    "publisher_approved": true
+  },
+  "slug": "three-rules-civil-war-risk-20261202",
+  "publisher_approved": true,
+  "article_sha256": "d161f078e906d4ae668efa9c02627cc995f9eea558bd42b59ccf4e2cb7e2c429"
+}
