@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "label": "UK announcement",
+      "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+      "verified": true,
+      "checked_at": "2026-12-03T01:37:34Z",
+      "claims": [
+        "Britain announced 16 entity designations and one individual designation, including five Rassvet firms."
+      ],
+      "evidence_excerpt": "The Foreign Office breaks out five Rassvet developers among the 16 sanctioned entities."
+    },
+    {
+      "label": "Reuters reporting, republished by MarketScreener",
+      "url": "https://www.marketscreener.com/news/uk-targets-russia-s-space-ambitions-with-new-round-of-sanctions-ce7851dcdb8bf326",
+      "verified": true,
+      "checked_at": "2026-12-03T01:37:34Z",
+      "claims": [
+        "Reuters separately reported the designations and attributed the military assessment to Britain."
+      ],
+      "evidence_excerpt": "The wire report lists five Rassvet developers and describes UK concerns about potential military use."
+    }
+  ],
+  "image": {
+    "original_source": "EP News original AI illustration with approved EP News masthead",
+    "attribution": "EP News",
+    "rights": "EP News editorial use",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "path": "assets/images/uk-russia-space-sanctions-20261202.jpg",
+    "sha256": "b90dfbc5e440303693a14ad2bfcd51691a3ea2baa0c35b336f5866e16efd339c",
+    "publisher_approved": true
+  },
+  "slug": "uk-russia-space-sanctions-20261202",
+  "publisher_approved": true,
+  "article_sha256": "6df246c956149cb8f12c6a1a2f13573515174d6e286ffa3f123020180cf2c663"
+}
