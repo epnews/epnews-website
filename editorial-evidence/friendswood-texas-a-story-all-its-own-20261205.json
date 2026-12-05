@@ -1,0 +1,57 @@
+{
+  "sources": [
+    {
+      "url": "https://www.ci.friendswood.tx.us/402/History-of-Friendswood",
+      "verified": true,
+      "checked_at": "2026-12-05",
+      "evidence_excerpt": "In 1895 Brown and Lewis established a Quaker colony on prairie bordered by four wooded creeks and recorded its name July 15. The Academy was built using timber felled by the 1900 storm and served as church, school and gathering place. It drew students from nearby towns. City historian Joyce Baker describes Independence Day as a longstanding annual tradition.",
+      "claims": [
+        "In 1895 Brown and Lewis established a Quaker colony on prairie bordered by four wooded creeks and recorded its name July 15.",
+        "The Academy was built using timber felled by the 1900 storm and served as church, school and gathering place. It drew students from nearby towns.",
+        "City historian Joyce Baker describes Independence Day as a longstanding annual tradition."
+      ]
+    },
+    {
+      "url": "https://www.galvestoncountytx.gov/county-offices/county-museum/community-histories/friendswood",
+      "verified": true,
+      "checked_at": "2026-12-05",
+      "evidence_excerpt": "The county identifies Friendswood as the only permanent Texas town that began as a Quaker colony. The local historical society maintains the Quaker Marker Trail, Frank J. Brown Heritage Museum and 1902 Perry House.",
+      "claims": [
+        "The county identifies Friendswood as the only permanent Texas town that began as a Quaker colony.",
+        "The local historical society maintains the Quaker Marker Trail, Frank J. Brown Heritage Museum and 1902 Perry House."
+      ]
+    },
+    {
+      "url": "https://atlas.thc.texas.gov/Details/5167007437",
+      "verified": true,
+      "checked_at": "2026-12-05",
+      "evidence_excerpt": "A historical marker at Stevenson Park commemorates the fig industry. Two preserving plants supported local growers and jobs including during the Depression. The last commercial fig preserving plant on the Texas Gulf Coast closed in Friendswood in 1968.",
+      "claims": [
+        "A historical marker at Stevenson Park commemorates the fig industry.",
+        "Two preserving plants supported local growers and jobs including during the Depression. The last commercial fig preserving plant on the Texas Gulf Coast closed in Friendswood in 1968."
+      ]
+    },
+    {
+      "url": "https://www.ci.friendswood.tx.us/381/July-4th-Celebration-July",
+      "verified": true,
+      "checked_at": "2026-12-05",
+      "evidence_excerpt": "The 2026 celebration listed a parade on Friendswood Drive and fireworks at Centennial Park.",
+      "claims": [
+        "The 2026 celebration listed a parade on Friendswood Drive and fireworks at Centennial Park."
+      ]
+    }
+  ],
+  "image": {
+    "original_source": "Original AI artwork generated for the EP News Friendswood spotlight, recomposed from the original EP News Facebook illustration. The scene represents a Gulf Coast landscape.",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original editorial illustration created for EP News. EP News supplied its approved masthead.",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "path": "assets/images/friendswood-texas-a-story-all-its-own-20261205.png",
+    "sha256": "f4be15c5c57cc96baa003e7ba260ba1607b37d034b365b8e5222b61086acb5d5",
+    "publisher_approved": true
+  },
+  "slug": "friendswood-texas-a-story-all-its-own-20261205",
+  "publisher_approved": true,
+  "article_sha256": "09aa3f53cfefb33e94343009c0fe86d793f20b541e54b602ed517b718fd243ff"
+}
