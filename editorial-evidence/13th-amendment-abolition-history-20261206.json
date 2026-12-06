@@ -1,0 +1,142 @@
+{
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/SMAN-110/html/SMAN-110-pg1111.htm",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Georgia completed ratification December 6; Seward certified December 18."
+      ],
+      "evidence_excerpt": "Georgia completed ratification December 6; Seward certified December 18."
+    },
+    {
+      "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Ratification abolished slavery with a criminal-punishment exception."
+      ],
+      "evidence_excerpt": "Ratification abolished slavery with a criminal-punishment exception."
+    },
+    {
+      "url": "https://www.history.com/this-day-in-history/december-18/slavery-abolished-in-america",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Article dates Georgia ratification December 2."
+      ],
+      "evidence_excerpt": "Article dates Georgia ratification December 2."
+    },
+    {
+      "url": "https://avalon.law.yale.edu/19th_century/csa_missec.asp",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Delegates explicitly tied secession to slavery."
+      ],
+      "evidence_excerpt": "Delegates explicitly tied secession to slavery."
+    },
+    {
+      "url": "https://avalon.law.yale.edu/19th_century/csa_scarsec.asp",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Delegates objected to Northern obstruction of fugitive-slave laws."
+      ],
+      "evidence_excerpt": "Delegates objected to Northern obstruction of fugitive-slave laws."
+    },
+    {
+      "url": "https://www.loc.gov/collections/abraham-lincoln-papers/articles-and-essays/abraham-lincoln-and-emancipation/",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Lincoln had drafted emancipation proclamation before Greeley reply."
+      ],
+      "evidence_excerpt": "Lincoln had drafted emancipation proclamation before Greeley reply."
+    },
+    {
+      "url": "https://thevalentine.org/wp-content/uploads/2024/01/measuring-rod-textbooks-cc.pdf",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Guide instructed committees to reject books that said the South fought to hold slaves."
+      ],
+      "evidence_excerpt": "Guide instructed committees to reject books that said the South fought to hold slaves."
+    },
+    {
+      "url": "https://home.nps.gov/rich/arming-the-enslaved.htm",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Confederate legislation authorized Black enlistment in March 1865."
+      ],
+      "evidence_excerpt": "Confederate legislation authorized Black enlistment in March 1865."
+    },
+    {
+      "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Proclamation had geographic limits; nearly 200,000 Black soldiers and sailors served the Union."
+      ],
+      "evidence_excerpt": "Proclamation had geographic limits; nearly 200,000 Black soldiers and sailors served the Union."
+    },
+    {
+      "url": "https://www.nps.gov/fomr/learn/management/upload/FOMR_FD_2015_508.pdf",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Three freedom seekers arrived in May 1861."
+      ],
+      "evidence_excerpt": "Three freedom seekers arrived in May 1861."
+    },
+    {
+      "url": "https://visit.archives.gov/whats-on/explore-exhibits/general-order-no-3-june-19-1865",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Army announced emancipation in Galveston June 19, 1865."
+      ],
+      "evidence_excerpt": "Army announced emancipation in Galveston June 19, 1865."
+    },
+    {
+      "url": "https://www.ericfoner.com/articles/2013SAQ.html",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Foner describes the Dunning School and Du Bois’s 1935 challenge."
+      ],
+      "evidence_excerpt": "Foner describes the Dunning School and Du Bois’s 1935 challenge."
+    },
+    {
+      "url": "https://1619education.org/blog/1619-project-and-long-battle-over-us-history",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Editor describes narrowing assertion to some colonists."
+      ],
+      "evidence_excerpt": "Editor describes narrowing assertion to some colonists."
+    },
+    {
+      "url": "https://www.historynewsnetwork.org/article/i-helped-fact-check-the-1619-project-the-times-ign",
+      "verified": true,
+      "checked_at": "2026-12-06T10:04:53-06:00",
+      "claims": [
+        "Historian describes disputing the broad assertion."
+      ],
+      "evidence_excerpt": "Historian describes disputing the broad assertion."
+    }
+  ],
+  "image": {
+    "authentic": true,
+    "original_source": "https://www.archives.gov/files/milestone-documents/images/doc-040-big.jpg",
+    "attribution": "National Archives, Record Group 11. EP News layout.",
+    "rights": "Public-domain U.S. congressional record held by the National Archives.",
+    "sha256": "6b3110ae09fb89b680f92aa7a6a3acefbed1300a209bc2a5b131295019905ad3",
+    "path": "assets/images/13th-amendment-abolition-history-20261206.jpg",
+    "publisher_approved": true
+  },
+  "slug": "13th-amendment-abolition-history-20261206",
+  "publisher_approved": true,
+  "article_sha256": "716383c938a1cbf5eb62e9f50bd5508ba3a2fc78c8203cf919e4b4aed128536f"
+}
