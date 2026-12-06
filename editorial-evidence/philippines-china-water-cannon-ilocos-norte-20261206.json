@@ -1,0 +1,79 @@
+{
+  "sources": [
+    {
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1011840/dfa-formal-diplomatic-protest-filed-with-chinese-embassy-over-maritime-incident/story/",
+      "verified": true,
+      "checked_at": "2026-12-06T11:48:21-06:00",
+      "claims": [
+        "The Philippine foreign ministry confirmed the protest and invoked UNCLOS and the 2016 award."
+      ],
+      "evidence_excerpt": "The Philippine foreign ministry confirmed the protest and invoked UNCLOS and the 2016 award."
+    },
+    {
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1011818/china-water-cannons-vs-pcg-ship-off-ilocos-norte-was-legitimate-restrained/story/",
+      "verified": true,
+      "checked_at": "2026-12-06T11:48:21-06:00",
+      "claims": [
+        "Jiang Lue acknowledged discharging a water cannon and claimed the Philippine vessel posed a safety threat."
+      ],
+      "evidence_excerpt": "Jiang Lue acknowledged discharging a water cannon and claimed the Philippine vessel posed a safety threat."
+    },
+    {
+      "url": "https://www.pna.gov.ph/article/us-condemns-chinas-water-cannon-attack-on-pcg-vessel-off-ilocos-norte",
+      "verified": true,
+      "checked_at": "2026-12-06T11:48:21-06:00",
+      "claims": [
+        "Ambassador Lee Lipton condemned the encounter. Philippine authorities placed the ship about 100 nautical miles northwest of Ilocos Norte."
+      ],
+      "evidence_excerpt": "Ambassador Lee Lipton condemned the encounter. Philippine authorities placed the ship about 100 nautical miles northwest of Ilocos Norte."
+    },
+    {
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/5/china-coast-guard-ship-carried-out-dangerous-maneuvers-vs-brp-teresa-magbanua-pcg-says-1819",
+      "verified": true,
+      "checked_at": "2026-12-06T11:48:21-06:00",
+      "claims": [
+        "The Philippine Coast Guard says its flagship was monitoring Tan Suo Er Hao when a Chinese ship prevented its approach."
+      ],
+      "evidence_excerpt": "The Philippine Coast Guard says its flagship was monitoring Tan Suo Er Hao when a Chinese ship prevented its approach."
+    },
+    {
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/6/3-chinese-research-vessels-now-present-in-philippine-eez-says-ph-coast-guard-2136",
+      "verified": true,
+      "checked_at": "2026-12-06T11:48:21-06:00",
+      "claims": [
+        "Philippine authorities reported three research or test vessels off Ilocos and Batanes."
+      ],
+      "evidence_excerpt": "Philippine authorities reported three research or test vessels off Ilocos and Batanes."
+    },
+    {
+      "url": "https://www.un.org/Depts/los/convention_agreements/texts/unclos/part13.htm",
+      "verified": true,
+      "checked_at": "2026-12-06T11:48:21-06:00",
+      "claims": [
+        "Article 246 establishes a consent regime for marine scientific research in an exclusive economic zone."
+      ],
+      "evidence_excerpt": "Article 246 establishes a consent regime for marine scientific research in an exclusive economic zone."
+    },
+    {
+      "url": "https://www.un.org/Depts/los/convention_agreements/texts/unclos/part5.htm",
+      "verified": true,
+      "checked_at": "2026-12-06T11:48:21-06:00",
+      "claims": [
+        "Articles 56 and 58 address coastal-state jurisdiction and navigation freedoms."
+      ],
+      "evidence_excerpt": "Articles 56 and 58 address coastal-state jurisdiction and navigation freedoms."
+    }
+  ],
+  "image": {
+    "authentic": true,
+    "original_source": "https://www.dvidshub.net/image/9641645/balikatan-2026-group-sail",
+    "attribution": "File photo: U.S. Navy / Petty Officer 1st Class John Hetherington, via DVIDS. Balikatan 2026.",
+    "rights": "Public domain U.S. Navy photograph as marked by DVIDS.",
+    "sha256": "d7306248c21ec806dc7e89e34bb8015f0c516b5204c68d6414c5164515877dd6",
+    "path": "assets/images/philippines-china-water-cannon-ilocos-norte-20261206.jpg",
+    "publisher_approved": true
+  },
+  "slug": "philippines-china-water-cannon-ilocos-norte-20261206",
+  "publisher_approved": true,
+  "article_sha256": "642d6d90fd5489354ec5eaed6fce17f3695f8e44497ec35677d55132b46f598e"
+}
