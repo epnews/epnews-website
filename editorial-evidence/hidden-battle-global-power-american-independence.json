@@ -1,0 +1,389 @@
+{
+  "sources": [
+    {
+      "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "2030 first gas; 2030–31 readiness; 2027 financing target"
+      ],
+      "evidence_excerpt": "Announced target and disclosed financing plan",
+      "claim_table_id": "B02"
+    },
+    {
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Source context for U.S. Energy Information Administration"
+      ],
+      "evidence_excerpt": "A gas project in Argentina could employ American contractors, send cargoes across the Atlantic and earn returns for investors in Italy and the United Arab Emirates. The same month its owners approved construction, a U.S. government analysis documented how severely fighting with Iran had curtailed oil shipments through the Strait of Hormuz. Europe was negotiating extra time for fossil-fuel importers to meet methane rules. Each development answers a different immediate problem. Together, they show why the power to extract, refine, move and finance resources matters as much as the location of the deposits."
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/methane-regulation-eu-agrees-targeted-amendment-to-safeguard-security-of-supply/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "EU Jan. 2027→Jan. 2029 and Aug. 2028→Aug. 2030"
+      ],
+      "evidence_excerpt": "Provisional agreement, Parliament position adopted Nov. 26, Council approval/publication unverified",
+      "claim_table_id": "D04"
+    },
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Trump Corollary"
+      ],
+      "evidence_excerpt": "Published doctrine, confirmed",
+      "claim_table_id": "A01"
+    },
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/12/america-250-presidential-message-on-the-anniversary-of-the-monroe-doctrine/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Trump Corollary"
+      ],
+      "evidence_excerpt": "Published doctrine, confirmed",
+      "claim_table_id": "A01"
+    },
+    {
+      "url": "https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-NATIONAL-DEFENSE-STRATEGY.PDF#page=25",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Trump Corollary"
+      ],
+      "evidence_excerpt": "Published doctrine, confirmed",
+      "claim_table_id": "A01"
+    },
+    {
+      "url": "https://xrg.com/en/news/Argentina-LNG-Moves-to-Delivery-XRG-YPF-and-Eni-Take-Final-Investment-Decision",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Source context for XRG"
+      ],
+      "evidence_excerpt": "On November 30, Argentina’s YPF, Italy’s Eni and the UAE’s XRG announced a final investment decision for Argentina LNG. The project would move Vaca Muerta gas to the Atlantic coast by pipeline and use two floating liquefaction facilities with a combined planned capacity of 12 million metric tonnes a year. The partners target first gas in 2030. YPF’s securities filing puts readiness for startup in 2030–31 and dates the project companies’ investment decision to November 27. YPF is to hold 36% in the two project companies, with Eni and XRG at 32% each. YPF disclosed an estimated $50.75 billion in investment, consistent with the nearly $51 billion reported by Reuters. That figure describes the project’s expected scale over its life. Actual spending, first gas and sustained exports are distinct milestones."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/904851/000155485526002449/MainDocument.htm",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "2030 first gas; 2030–31 readiness; 2027 financing target"
+      ],
+      "evidence_excerpt": "Announced target and disclosed financing plan",
+      "claim_table_id": "B02"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "$50.75B, 12 MTPA, 36/32/32 ownership"
+      ],
+      "evidence_excerpt": "Nov. 27 FID; publicly announced Nov. 30. Capacity and spending are forecasts",
+      "claim_table_id": "B01"
+    },
+    {
+      "url": "https://exim.gov/news/exim-signs-7-billion-argentina-build-future-framework-prioritize-energy-security-and-critical",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "U.S.–Argentina up to $7B through 2027"
+      ],
+      "evidence_excerpt": "Signed framework",
+      "claim_table_id": "A02"
+    },
+    {
+      "url": "https://www.ogj.com/general-interest/news/55409275/ypf-eni-xrg-target-november-fid-for-argentina-lng",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "McDermott and Pumpco consortium"
+      ],
+      "evidence_excerpt": "Reported contract awards; pipeline award subject to FID",
+      "claim_table_id": "B04"
+    },
+    {
+      "url": "https://ebs.publicnow.com/view/9F2813563794E57D79F3D79C7E9D22E5595E4B7C",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "McDermott and Pumpco consortium"
+      ],
+      "evidence_excerpt": "Reported contract awards; pipeline award subject to FID",
+      "claim_table_id": "B04"
+    },
+    {
+      "url": "https://cnyor.cancilleria.gob.ar/en/argentina-and-united-states-launched-andes%E2%80%93atlantic-corridor-new-york",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "EXIM up to $6B for LNG"
+      ],
+      "evidence_excerpt": "Signed nonbinding indicative term sheet; reported by both governments",
+      "claim_table_id": "B03"
+    },
+    {
+      "url": "https://www.reuters.com/world/americas/venezuela-unveils-long-awaited-economic-framework-puts-debt-2375-billion-2026-11-24/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "969k b/d November exports, down 10%; 2.9M b/d 2036 production target"
+      ],
+      "evidence_excerpt": "Tracked shipments vs. government projection",
+      "claim_table_id": "B06"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/venezuelas-oil-exports-down-november-9-month-low-shipping-data-says-2026-12-01/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "969k b/d November exports, down 10%; 2.9M b/d 2036 production target"
+      ],
+      "evidence_excerpt": "Tracked shipments vs. government projection",
+      "claim_table_id": "B06"
+    },
+    {
+      "url": "https://www.everycrsreport.com/files/2026-11-30_R49186_6937116e5081a865a11059189b61f3034b401ae5.html",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Venezuela account $12.3B received, $12.1B disbursed through Sep. 30"
+      ],
+      "evidence_excerpt": "Measured flows relayed by CRS from KPMG report",
+      "claim_table_id": "B07"
+    },
+    {
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=33",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Critical-mineral refining concentration"
+      ],
+      "evidence_excerpt": "IEA measured estimates to 2025",
+      "claim_table_id": "D01"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-23/html/2026-15003.htm",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "EO July 20, Jan. 1, 2027 limits and Bloomberg Dec. 4 report"
+      ],
+      "evidence_excerpt": "Order confirmed; reported industry briefings attributed",
+      "claim_table_id": "D02"
+    },
+    {
+      "url": "https://news.bloomberglaw.com/crypto/us-to-allow-chinese-critical-minerals-despite-trump-ban-1",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "EO July 20, Jan. 1, 2027 limits and Bloomberg Dec. 4 report"
+      ],
+      "evidence_excerpt": "Order confirmed; reported industry briefings attributed",
+      "claim_table_id": "D02"
+    },
+    {
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=35",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Source context for IEA reserve analysis"
+      ],
+      "evidence_excerpt": "Argentina’s lithium and Brazil’s mineral resources add options in different supply chains. Argentina’s lithium cannot substitute for rare earths used in some magnets. Brazil’s Serra Verde says its Goiás operation began commercial production of mixed rare-earth concentrate in 2024, an intermediate product. In Argentina, Rio Tinto announced a $1.175 billion financing package for expansion at Rincón, with first production expected in 2028 and a three-year ramp-up. Canada offers upstream mining and refining expertise, as well as a specific downstream test: the Saskatchewan Research Council’s rare-earth facility was scheduled for commissioning by December 2026 and ramp-up to operations in 2027. Those dates are the operator’s schedule. Qualified commercial shipments and customer acceptance are the evidence that would establish replacement capacity."
+    },
+    {
+      "url": "https://svpm.com.br/en/serra-verde-enters-commercial-production/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Alternative capacity in Argentina, Brazil and Canada"
+      ],
+      "evidence_excerpt": "Rincón financing announced; Brazil concentrate commercially produced per operator; Canada commissioning/ramp planned",
+      "claim_table_id": "D03"
+    },
+    {
+      "url": "https://www.riotinto.com/news/releases/2026/rio-tinto-secures-1-175-billion-financing-package-for-rincon-lithium-project-in-argentina",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Alternative capacity in Argentina, Brazil and Canada"
+      ],
+      "evidence_excerpt": "Rincón financing announced; Brazil concentrate commercially produced per operator; Canada commissioning/ramp planned",
+      "claim_table_id": "D03"
+    },
+    {
+      "url": "https://www.src.sk.ca/campaigns/rare-earth-processing-facility",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Alternative capacity in Argentina, Brazil and Canada"
+      ],
+      "evidence_excerpt": "Rincón financing announced; Brazil concentrate commercially produced per operator; Canada commissioning/ramp planned",
+      "claim_table_id": "D03"
+    },
+    {
+      "url": "https://www.iea.org/about/strait-of-hormuz",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Hormuz 20M b/d annual 2025; selected quarters 21.6, 5.1 and 9.1M b/d"
+      ],
+      "evidence_excerpt": "IEA and EIA observations from different series",
+      "claim_table_id": "C01"
+    },
+    {
+      "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Hormuz 20M b/d annual 2025; selected quarters 21.6, 5.1 and 9.1M b/d"
+      ],
+      "evidence_excerpt": "IEA and EIA observations from different series",
+      "claim_table_id": "C01"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Source context for Reuters, December 8"
+      ],
+      "evidence_excerpt": "The transition is expensive because existing supply still has to move. The IEA estimates roughly 20 million barrels a day of oil and products passed through Hormuz in 2025, about a quarter of seaborne oil trade. The EIA’s quarterly series put total oil flows at 21.6 million barrels a day in the fourth quarter of 2025, 5.1 million in the second quarter of 2026 and 9.1 million in the third quarter. Smaller vessels, ship-to-ship transfers and bypass infrastructure helped restore some movement. A more secure Western Hemisphere could diversify future supply, while global prices, freight and insurance still transmit disruptions to U.S. buyers. On December 8, Reuters reported that tanker attacks had slowed traffic again and that the latest shipping risks were competing with signs of improving oil supply in setting prices."
+    },
+    {
+      "url": "https://www.cbo.gov/publication/62756",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "$38B Aug. 1 CBO; >$47B October Pentagon estimate via Reuters"
+      ],
+      "evidence_excerpt": "Cost estimates with distinct scopes",
+      "claim_table_id": "C02"
+    },
+    {
+      "url": "https://www.reuters.com/world/middle-east/us-costs-iran-war-rise-over-47-billion-according-pentagon-estimate-2026-10-28/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "$38B Aug. 1 CBO; >$47B October Pentagon estimate via Reuters"
+      ],
+      "evidence_excerpt": "Cost estimates with distinct scopes",
+      "claim_table_id": "C02"
+    },
+    {
+      "url": "https://institute.kse.ua/news/russian-oil-tracker-november-2026-russias-oil-export-revenues-rose-to-21-1-billion-on-higher-global-prices-even-as-export-volumes-remained-below-last-year/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Source context for KSE Oil Tracker"
+      ],
+      "evidence_excerpt": "Russia shows how the price shock can redistribute gains. KSE Institute estimated Russian crude and petroleum-product export revenue at $21.1 billion in October, up from $17.5 billion in September, with October volumes still below the prior year. Its chartbook estimated that the average export-price discount narrowed from $24.70 to $22.30 a barrel between those months. Sanctions can still compress prices and raise transaction costs even when global benchmarks rise. KSE’s base case placed 2025 revenue at $158 billion and projected $194 billion for 2026, $151 billion for 2027 and $129 billion for 2028, assuming existing sanctions and an end to large-scale U.S.–Iran conflict by November. The $36 billion arithmetic increase is a modeled change in gross export receipts. Company profit and Kremlin budget revenue are separate measures."
+    },
+    {
+      "url": "https://sanctions.kse.ua/wp-content/uploads/2026/12/KSE_Chartbook_NOV26.pdf#page=2",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "KSE $17.5B Sep., $21.1B Oct.; discounts $24.70 to $22.30/bbl"
+      ],
+      "evidence_excerpt": "Market estimates",
+      "claim_table_id": "C03"
+    },
+    {
+      "url": "https://apnews.com/article/840b4f885d99714bdb7813c0d56213cf",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Russian–Iranian defense and transport ties"
+      ],
+      "evidence_excerpt": "AP official-source transfer report; Tasnim ratification report",
+      "claim_table_id": "C05"
+    },
+    {
+      "url": "https://www.tasnimnews.ir/en/news/2026/11/08/3743663/snsc-ratifies-russia-iran-agreement-on-rasht-astara-railroad",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Russian–Iranian defense and transport ties"
+      ],
+      "evidence_excerpt": "AP official-source transfer report; Tasnim ratification report",
+      "claim_table_id": "C05"
+    },
+    {
+      "url": "https://www.everycrsreport.com/reports/R48887.html",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Source context for Congressional Research Service"
+      ],
+      "evidence_excerpt": "Four paths would change Moscow’s position. A prolonged conflict could sustain higher prices and increase demands on U.S. munitions and shipping protection, though disrupted trade and weaker demand could offset some upside. A successful limited operation that durably restored safe passage could lower the risk premium and reduce Tehran’s leverage. An American-aligned Iranian government could put Russian defense ties and north-south transport ambitions at risk, with the outcome dependent on what a successor government actually does. A negotiated settlement could reduce oil prices while leaving much of the bilateral relationship intact. Each is conditional. The Congressional Research Service documents ceasefire and negotiation attempts as well as renewed fighting, a reminder that a declared agreement and restored shipping are separate milestones. Higher Russian receipts alone cannot establish coordination or intent."
+    },
+    {
+      "url": "https://oeil.europarl.europa.eu/en/procedure-document-summary/pdf?id=1925526",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "EU Jan. 2027→Jan. 2029 and Aug. 2028→Aug. 2030"
+      ],
+      "evidence_excerpt": "Provisional agreement, Parliament position adopted Nov. 26, Council approval/publication unverified",
+      "claim_table_id": "D04"
+    },
+    {
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16688-2026-INIT/en/pdf",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "EU Jan. 2027→Jan. 2029 and Aug. 2028→Aug. 2030"
+      ],
+      "evidence_excerpt": "Provisional agreement, Parliament position adopted Nov. 26, Council approval/publication unverified",
+      "claim_table_id": "D04"
+    },
+    {
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "India bought 2.07M b/d Russian crude in October; U.S.–India interim trade framework announced"
+      ],
+      "evidence_excerpt": "KSE estimate and official bilateral announcement",
+      "claim_table_id": "A03"
+    },
+    {
+      "url": "https://www.dgma.gov.in/download/1793960541_6aedaa5def546_final-monthly-report-for-dgma-september-2026.pdf#page=140",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Source context for India’s maritime administration, September report"
+      ],
+      "evidence_excerpt": "Washington seeks resilient supply chains and influence close to home. China has powerful positions in processing and strong incentives to preserve access to feedstock and customers abroad. Russia benefits when higher energy prices outweigh discounts and restrictions, while its long-term influence depends on customers and transport relationships. Europe is using its market and rulemaking power to buy diversity and preserve policy autonomy. India’s priorities include affordable imports, industrial expansion and room to work with several partners. KSE estimated that India bought 2.07 million barrels a day of Russian crude in October, while India’s own maritime reporting highlighted the importance of Hormuz to its energy security. Those ties coexist with Washington and New Delhi’s February announcement of a framework for an interim trade agreement. Eni and XRG’s Argentine stakes likewise show that European and Gulf participation can strengthen an Atlantic supply option without giving Washington ownership."
+    },
+    {
+      "url": "https://energy.ec.europa.eu/news/co-legislators-agree-targeted-amendment-methane-regulation-ensure-supply-security-amid-energy-crisis-2026-11-19_en",
+      "verified": true,
+      "checked_at": "2026-12-08",
+      "claims": [
+        "Source context for European Commission"
+      ],
+      "evidence_excerpt": "Reference for the attributed finding in the corresponding article section."
+    }
+  ],
+  "image": {
+    "original_source": "EP News original AI-generated fictional LNG terminal illustration with official EP News masthead from Drive ID 1yIs46bkEAbPU4d6na5QyOO6gtLbPmYzk",
+    "attribution": "EP News | AI-generated editorial illustration",
+    "rights": "EP News editorial use; no third-party stock photography",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "path": "assets/images/hidden-battle-global-power-american-independence.jpg",
+    "sha256": "82ff13fbb674277b325ba11788367ba96a34ce647c7ef107e47b8565b1a518a3",
+    "publisher_approved": true
+  },
+  "slug": "hidden-battle-global-power-american-independence",
+  "publisher_approved": true,
+  "article_sha256": "b8a52b5d064b9cf126a75b20e90977522f409b75f57dfa68dc46e015a344e2fd"
+}
