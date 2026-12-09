@@ -1,0 +1,116 @@
+{
+  "sources": [
+    {
+      "url": "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf",
+      "verified": true,
+      "claims": [
+        "The second overseas list contains 19 entries, eight in Canada and two in Argentina, and includes Lac Knife."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Official designation only. No purchase or construction inferred."
+    },
+    {
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-more-than-100-deals-under-the-critical-minerals-r.html",
+      "verified": true,
+      "claims": [
+        "Ottawa announced 35 arrangements with 13 countries to advance 16 projects valued at C$15.7 billion."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Announced portfolio. The headline value is project value."
+    },
+    {
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-over-100-deals-under-the-critical-mi.html",
+      "verified": true,
+      "claims": [
+        "The Lac Knife agreement with C4V is nonbinding. Ottawa lists completed Marathon financing and binding Georgia Lake offtake."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Compare a nonbinding memorandum, construction financing and a signed forward purchase. No delivery inferred."
+    },
+    {
+      "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b",
+      "verified": true,
+      "claims": [
+        "The FT reports discussions with Glencore and First Quantum and identifies Panama and Peru as prospective feed sources."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Reported talks. No construction, financing terms, feed agreement or public cost verified."
+    },
+    {
+      "url": "https://www.reuters.com/business/retail-consumer/us-talks-with-glencore-first-quantum-build-copper-smelter-ft-reports-2026-12-08/",
+      "verified": true,
+      "claims": [
+        "Reuters attributes the Alabama discussions and the two potential sources to the Financial Times."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Secondary account of the same reporting."
+    },
+    {
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+      "verified": true,
+      "claims": [
+        "USGS counts two primary U.S. copper smelters and lists secondary smelters separately."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Measured industry baseline. A third primary smelter is conditional."
+    },
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+      "verified": true,
+      "claims": [
+        "The strategy calls for strengthening critical supply chains in the Western Hemisphere under the Trump Corollary."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Published policy. The application to Alabama is analysis."
+    },
+    {
+      "url": "https://www.reuters.com/sustainability/first-quantum-takes-steps-reopen-panama-mine-dogged-by-political-environmental-2026-12-07/",
+      "verified": true,
+      "claims": [
+        "Reuters reports the historic one-percent global share, 2023 closure, staff transfers, stockpile activity, environmental objections and the company response."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Historical output and current preparations. Reopening approval and new extraction are pending."
+    },
+    {
+      "url": "https://www.first-quantum.com/news/first-quantum-provides-update-on-cobre-panama-3/",
+      "verified": true,
+      "claims": [
+        "Company statement describes the commission's recommendation to negotiate restart terms and support an orderly closure."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Company account of an official recommendation. Closure obligations and public cost remain open."
+    },
+    {
+      "url": "https://www.acquisition.gov/dfars/subpart-225.70-authorization-acts-appropriations-acts-and-other-statutory-restrictions-foreign-acquisition",
+      "verified": true,
+      "claims": [
+        "Sections 225.7018-2 and 225.7018-4 cover the January 1, 2027 sourcing expansion and nonavailability determinations."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Published rule. The listed categories differ from copper."
+    },
+    {
+      "url": "https://news.bloomberglaw.com/international-trade/us-to-allow-chinese-critical-minerals-despite-trump-ban-1",
+      "verified": true,
+      "claims": [
+        "Bloomberg reports the Pentagon told contractors it would offer waivers after the tighter sourcing date."
+      ],
+      "checked_at": "2026-12-09",
+      "evidence_excerpt": "Reported implementation intent. Award counts, durations and replacement costs are unverified."
+    }
+  ],
+  "image": {
+    "original_source": "Original AI-generated generic furnace illustration created for EP News, with approved EP News masthead composited separately.",
+    "attribution": "EP News | AI-generated editorial illustration",
+    "rights": "Original editorial illustration prepared for EP News website use; EP News masthead supplied by publisher.",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "path": "assets/images/EP_News_Critical_Minerals_Hero.jpg",
+    "sha256": "4edbba81d0fd1e87d1f6d94ae60a9570fd545f3047c0ee8de59e8d69a70ed492",
+    "publisher_approved": true
+  },
+  "slug": "us-europe-critical-minerals-20261209",
+  "publisher_approved": true,
+  "article_sha256": "18c3b2aefc106654d462d1e6e5e4bd24b904eaff8a5f0e698d4932e51a488b4c"
+}
