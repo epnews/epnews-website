@@ -1,0 +1,103 @@
+{
+  "status": "HOLD",
+  "checked_at": "2026-12-10",
+  "sources": [
+    {
+      "label": "Bloomberg, Dec. 4 waiver reporting",
+      "url": "https://news.bloomberglaw.com/federal-contracting/us-to-allow-chinese-critical-minerals-despite-trump-ban-1",
+      "verified": true,
+      "checked_at": "2026-12-10",
+      "claims": [
+        "Pentagon officials reportedly told major contractors urgent waivers would be available."
+      ],
+      "evidence_excerpt": "Report based on unnamed people familiar with discussions. No individual approvals verified."
+    },
+    {
+      "label": "Defense Federal Acquisition Regulation Supplement",
+      "url": "https://www.acquisition.gov/dfars/subpart-225.70-authorization-acts-appropriations-acts-and-other-statutory-restrictions-foreign-acquisition",
+      "verified": true,
+      "checked_at": "2026-12-10",
+      "claims": [
+        "January 1, 2027 upstream restriction and exceptions."
+      ],
+      "evidence_excerpt": "225.7018-2 expands covered activity to mining, refining and separation. Read with 225.7018-3 and 225.7018-4."
+    },
+    {
+      "label": "White House, Executive Order 14415",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/07/eo-14415.pdf",
+      "verified": true,
+      "checked_at": "2026-12-10",
+      "claims": [
+        "July order narrows waiver use and provides a mitigation-plan pathway."
+      ],
+      "evidence_excerpt": "Section 2 limits specified statutory waivers effective January 1, 2027, subject to specified pathways."
+    },
+    {
+      "label": "International Energy Agency, Rare Earth Elements",
+      "url": "https://www.iea.org/reports/rare-earth-elements/executive-summary",
+      "verified": true,
+      "checked_at": "2026-12-10",
+      "claims": [
+        "China accounted for 60% of mining, 91% of refining and 94% of sintered permanent magnet production in 2024, using IEA category definitions."
+      ],
+      "evidence_excerpt": "The mining and refining shares refer to magnet rare earths. The finished product share refers to sintered permanent magnets."
+    },
+    {
+      "label": "MP Materials, Q3 2026 Form 10-Q",
+      "url": "https://s25.q4cdn.com/570172628/files/content_files/10Q-MP-Q3-2026-Earnings-FINAL.pdf",
+      "verified": true,
+      "checked_at": "2026-12-10",
+      "claims": [
+        "Funding arrangements, price protection income, construction and start of Fort Worth magnet manufacturing."
+      ],
+      "evidence_excerpt": "Note 3 records $67.962 million in price protection income through September; approximately $80 million paid for Northlake land; Fort Worth manufacturing began December 2025."
+    },
+    {
+      "label": "MP Materials, Fall 2026 investor presentation",
+      "url": "https://s25.q4cdn.com/570172628/files/doc_downloads/2026/11/MP-Materials-Overview-Fall-2026.pdf",
+      "verified": true,
+      "checked_at": "2026-12-10",
+      "claims": [
+        "Federal equity, loan, price-floor terms and Northlake target."
+      ],
+      "evidence_excerpt": "$400 million initial investment; $150 million loan; 7,000 metric tons target capacity and late 2028 commissioning target."
+    },
+    {
+      "label": "Texas governor’s office, Northlake announcement",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-mp-materials-rare-earth-magnet-manufacturing-expansion-in-northlake",
+      "verified": true,
+      "checked_at": "2026-12-10",
+      "claims": [
+        "Texas announced over $1.25 billion in project capital investment."
+      ],
+      "evidence_excerpt": "Announced project capital investment is distinct from government funding and actual expenditure."
+    },
+    {
+      "label": "Government Accountability Office, GAO-24-107176",
+      "url": "https://www.gao.gov/products/gao-24-107176",
+      "verified": true,
+      "checked_at": "2026-12-10",
+      "claims": [
+        "Earlier Department of Defense rare-earth awards and stockpile oversight."
+      ],
+      "evidence_excerpt": "GAO reported approximately $439 million awarded since 2020 as of its 2024 review. Different scope from the MP financing."
+    }
+  ],
+  "image": {
+    "original_source": "Original EP News illustration generated with OpenAI image generation, with the approved EP News masthead applied separately.",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original generated editorial artwork and EP News-owned branding",
+    "authentic": false,
+    "kind": "ai-generated-editorial-illustration",
+    "width": 1600,
+    "height": 900,
+    "mime_type": "image/jpeg",
+    "size_bytes": 281563,
+    "path": "assets/images/pentagon-china-critical-minerals-cost-20261210.jpg",
+    "sha256": "ecfa9249907560848c9a4172fa4e4314c9c5aadd4390fced51be9f0150b607e7",
+    "publisher_approved": true
+  },
+  "slug": "pentagon-china-critical-minerals-cost-20261210",
+  "publisher_approved": true,
+  "article_sha256": "c61477b2cb5dfa9573031bd3be8b247bfcc27b552c2c94fe20b878c263e74a02"
+}
