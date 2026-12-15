@@ -1,6 +1,6 @@
 {
   "slug": "trump-tariff-strategy-purchase-commitments-20261215",
-  "publisher_approved": false,
+  "publisher_approved": true,
   "article_sha256": "18fab4eb4b5034525bc4b0560b344944b168cce9f2072cd7d278dffc14d9e685",
   "sources": [
     {
@@ -104,6 +104,6 @@
     "height": 900,
     "path": "assets/images/trump-tariff-strategy-website-1600x900.png",
     "sha256": "64cbebfcd31a557ed7ad1aabcb35d329c9fdabfa1b7c0e00e2ce0492aba68a7d",
-    "publisher_approved": false
+    "publisher_approved": true
   }
 }
