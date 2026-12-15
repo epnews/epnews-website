@@ -1,0 +1,109 @@
+{
+  "slug": "trump-tariff-strategy-purchase-commitments-20261215",
+  "publisher_approved": false,
+  "article_sha256": "18fab4eb4b5034525bc4b0560b344944b168cce9f2072cd7d278dffc14d9e685",
+  "sources": [
+    {
+      "label": "Reuters, Trump–Xi talks at the G20 (Dec. 15, 2026)",
+      "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+      "claims": [
+        "Dec. 15 G20 talks and Jan. 10 expiration"
+      ],
+      "evidence_excerpt": "Reuters reported that Trump and Xi were due to meet and that Trump expected the truce to extend past Jan. 10.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    },
+    {
+      "label": "European Commission, EU–U.S. energy cooperation and procurement terms",
+      "url": "https://energy.ec.europa.eu/topics/international-cooperation/key-partner-countries-and-regions/united-states-america_en",
+      "claims": [
+        "EU energy target and private purchasing decisions"
+      ],
+      "evidence_excerpt": "The Commission describes the anticipated $750 billion through 2028 and says purchases depend on commercial decisions.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    },
+    {
+      "label": "Congressional Research Service, U.S. trade relations with the European Union (Dec. 11, 2026)",
+      "url": "https://www.everycrsreport.com/reports/IF10931.html",
+      "claims": [
+        "June EU tariff commitments, separate investment and Section 122 expiration"
+      ],
+      "evidence_excerpt": "CRS documents June approval with guardrails, a separate expected investment figure, and the temporary U.S. tariff’s July expiration.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    },
+    {
+      "label": "U.S.–Japan joint statement, published by Japan’s Cabinet Secretariat",
+      "url": "https://www.cas.go.jp/jp/seisaku/tariff_measures/houmon/pdf/kyoudouseimei%28EN%29.pdf",
+      "claims": [
+        "Japan agriculture, energy and rice terms"
+      ],
+      "evidence_excerpt": "The joint statement specifies incremental purchases of $8 billion in farm and other products and $7 billion in energy annually, and a 75 percent increase in U.S. rice procurement within the existing program.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    },
+    {
+      "label": "White House, executive order implementing the Japan agreement (Sept. 4, 2025)",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/09/implementing-the-united-states-japan-agreement/",
+      "claims": [
+        "Japan implementation and investment"
+      ],
+      "evidence_excerpt": "The September executive order describes the $8 billion purchases and the distinct $550 billion investment arrangement.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    },
+    {
+      "label": "Reuters, announced Chinese non-soybean farm purchases (May 17, 2026)",
+      "url": "https://www.reuters.com/world/china/china-buy-least-17-billion-us-agricultural-products-annually-white-house-says-2026-05-17/",
+      "claims": [
+        "China’s separate $17 billion farm purchase commitment"
+      ],
+      "evidence_excerpt": "Reuters reported that the White House’s $17 billion annual figure for 2026 through 2028 excludes soybeans.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    },
+    {
+      "label": "S&P Global, soybean bookings and Census trade data (Dec. 10, 2026)",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/121026-trump-says-us-china-to-extend-trade-truce-beyond-jan-10",
+      "claims": [
+        "Soybean bookings and non-soy trade figures"
+      ],
+      "evidence_excerpt": "S&P Global reported USDA bookings of 19.8 million metric tons as of Dec. 3 and Census data showing $5.2 billion in non-soy products from January to October.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    },
+    {
+      "label": "U.S. Supreme Court, Learning Resources, Inc. v. Trump (Feb. 20, 2026)",
+      "url": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf",
+      "claims": [
+        "February IEEPA ruling"
+      ],
+      "evidence_excerpt": "The Court held that IEEPA does not authorize the president to impose tariffs.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    },
+    {
+      "label": "U.S. Department of Energy, LNG cargo and destination data (May 2026 report)",
+      "url": "https://www.energy.gov/sites/default/files/2026-07/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20May%202026.pdf",
+      "claims": [
+        "LNG cargo and destination data"
+      ],
+      "evidence_excerpt": "The Energy Department monthly report provides U.S. LNG export volumes, cargo counts and destination countries.",
+      "checked_at": "2026-12-15T12:45:00Z",
+      "verified": true
+    }
+  ],
+  "image": {
+    "original_source": "OpenAI-generated generic port illustration composited with the official EP News masthead from the site repository",
+    "attribution": "EP News / AI-generated editorial illustration",
+    "rights": "Original AI-generated illustration using EP News branding for EP News editorial publication",
+    "kind": "ai-generated-editorial-illustration",
+    "authentic": false,
+    "width": 1600,
+    "height": 900,
+    "path": "assets/images/trump-tariff-strategy-website-1600x900.png",
+    "sha256": "64cbebfcd31a557ed7ad1aabcb35d329c9fdabfa1b7c0e00e2ce0492aba68a7d",
+    "publisher_approved": false
+  }
+}

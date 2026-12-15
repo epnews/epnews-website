@@ -24,7 +24,7 @@ STORIES.push({
   ],
   "image": {
     "src": "assets/images/trump-tariff-strategy-website-1600x900.png",
-    "alt": "Editorial illustration of a Gulf Coast-style port with shipping containers and an LNG tanker. Text reads Trump’s Tariff Strategy and Billions in Purchase Commitments.",
+    "alt": "AI-generated editorial illustration of a Gulf Coast-style port with shipping containers and an LNG tanker. Text reads Trump’s Tariff Strategy and Billions in Purchase Commitments.",
     "credit": "EP News / AI-generated editorial illustration"
   },
   "sources": [
